@@ -7,7 +7,7 @@ export const SITE = {
   author: 'yanikawa',
   links: [
     { label: 'GitHub', href: 'https://github.com/yuuta1219' },
-    { label: 'X', href: 'https://x.com/yanikawa_runteq' },
+    { label: 'X', href: 'https://x.com/yanikawa_ch' },
   ],
 };
 
